@@ -17,10 +17,3 @@ dependencies = [
     "scikit-learn>=1.9.1",
     "statsmodels>=0.15.0",
 ]
-
-[project.scripts]
-04-parsingcbr = "04_parsingcbr:main"
-
-[build-system]
-requires = ["uv_build>=0.12.7,<0.13.0"]
-build-backend = "uv_build"
